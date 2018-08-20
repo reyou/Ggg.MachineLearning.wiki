@@ -40,13 +40,32 @@ ment of your website.
 
 ***
 
-**Supervised learning** is used for many practical machine learning problems today,
+## Supervised learning 
+is used for many practical machine learning problems today,
 such as spam detection, speech and handwriting recognition, computer vision, and
 more. A **spam-detection algorithm**, for example, is trained on examples of emails
 manually marked as spam or not spam (labeled data) and learns how to classify future
 emails.
 
-**Unsupervised learning** is also a powerful tool that is is widely used. Among other
+The typical **supervised learning** tasks are regression and classification.
+
+**Regression** attempts to predict the values of continuous output variables based on a
+set of input variables. 
+
+**Classification** aims to classify sets of inputs into two or more
+classes (discrete output variables). Both regression and classification models are trained
+based on a set of inputs with known outputs—where known outputs are the output
+variables values or classes, which are supervised problems.
+
+## Unsupervised learning 
+is also a powerful tool that is is widely used. Among other
 purposes, it’s used for discovering structure within data—for example, groups of simi-
 lar items known as clusters)—anomaly detection, image segmentation, and so on.
+
+A typical unsupervised learning task is **clustering**. With clustering, the goal of
+the algorithm is to discover dense regions, called clusters, in the input data by analyz-
+ing similarities between the input examples. There are no known classes used as a ref-
+erence.
+
+***
 
