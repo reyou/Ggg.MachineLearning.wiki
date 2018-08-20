@@ -1,1 +1,39 @@
-Welcome to the Ggg.MachineLearning wiki!
+Typical steps in a machine learning project:  
+![](https://s22.postimg.cc/eyozjfgtt/image.png)
+
+**Data collection**— First, the data needs to be gathered from various sources. The
+sources can be log files, database records, signals coming from sensors, and so
+on. Spark can help in loading the data from relational databases, CSV files,
+remote services, and distributed file systems like HDFS, or from real-time
+sources using Spark Streaming.
+
+**Data cleaning and preparation**— Data is not always available in a structured format
+appropriate for machine learning (text, images, sounds, binary data, and so
+forth), so you need to devise and carry out a method of transforming this
+unstructured data into numerical features. Additionally, you need to handle
+missing data and the different forms in which the same values can be entered
+(for example, “VW” and “Volkswagen” are the same carmaker). Often data also
+needs to be scaled so that all dimensions are of comparable ranges.
+
+**Data analysis and feature extraction**— Next you analyze the data, examine its corre-
+lations, and visualize them (using various tools) if necessary. (The number of
+dimensions might be reduced in this step if some of them don’t bring any extra
+information, for example, if they are redundant.) You then choose the appro-
+priate machine learning algorithm (or set of algorithms) and split the data into
+training and validation subsets—this is important because you would like to see
+how the model behaves on the data not seen during the training phase. Or you
+decide on a different cross-validation method, where you continuously split the
+data set into different training and validation data sets and average the results
+over the rounds.
+
+**Training the model**— Here you train a model by running an algorithm that learns
+a set of algorithm-specific parameters from the input data.
+
+**Model evaluation**— You then put the model to use on the validation data set and
+evaluate its performance according to some criteria. At this point, you may
+decide you need more input data or that you need to change the way features
+were extracted. You may also change the feature space or switch to a different
+model. In any of these cases, you would go back to step 1 or step 2.
+
+**Using the model**— Finally, you deploy the built model to the production environ-
+ment of your website.
