@@ -38,6 +38,8 @@ model. In any of these cases, you would go back to step 1 or step 2.
 **Using the model**— Finally, you deploy the built model to the production environ-
 ment of your website.
 
+***
+
 **Supervised learning** is used for many practical machine learning problems today,
 such as spam detection, speech and handwriting recognition, computer vision, and
 more. A **spam-detection algorithm**, for example, is trained on examples of emails
