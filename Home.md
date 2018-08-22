@@ -75,4 +75,8 @@ ing similarities between the input examples. There are no known classes used as 
 erence.
 
 ***
+https://stats.stackexchange.com/a/8077/218402  
+**Pearson** benchmarks linear relationship, **Spearman** benchmarks monotonic relationship (few infinities more general case, but for some power tradeoff).
+
+So if you assume/think that the relation is linear (or, as a special case, that those are a two measures of the same thing, so the relation is y=1⋅x+0) and the situation is not too weird (check other answers for details), go with Pearson. Otherwise use Spearman.
 
