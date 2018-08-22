@@ -81,5 +81,8 @@ https://stats.stackexchange.com/a/8077/218402
 So if you assume/think that the relation is linear (or, as a special case, that those are a two measures of the same thing, so the relation is y=1⋅x+0) and the situation is not too weird (check other answers for details), go with Pearson. Otherwise use Spearman.
 
 ### underfit (left), overfit (right) and fit nicely (middle)
-high bias (it’s underfitted) or high variance (it’s overfitted)
+high bias (it’s underfitted) or high variance (it’s overfitted)  
+
+Generally, overfitting occurs when the ratio of model complexity and training set size gets large. If you have a complex model, but also a relatively large training set, overfitting is less likely to occur.
+
 ![](https://s22.postimg.cc/8yyxqy1cx/image.png)
