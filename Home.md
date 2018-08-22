@@ -80,5 +80,5 @@ https://stats.stackexchange.com/a/8077/218402
 
 So if you assume/think that the relation is linear (or, as a special case, that those are a two measures of the same thing, so the relation is y=1⋅x+0) and the situation is not too weird (check other answers for details), go with Pearson. Otherwise use Spearman.
 
-### underfit, overfit and fit nicely  
+### underfit (left), overfit (right) and fit nicely (middle)
 ![](https://s22.postimg.cc/8yyxqy1cx/image.png)
