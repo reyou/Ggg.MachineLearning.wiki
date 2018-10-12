@@ -3,6 +3,7 @@
 * https://pandas.pydata.org
 * http://docs.continuum.io/anaconda/install/windows/
 * http://docs.anaconda.com/anaconda/user-guide/getting-started/
+* https://medium.com/@GalarnykMichael/setting-up-pycharm-with-anaconda-plus-installing-packages-windows-mac-db2b158bd8c
 ***
 The simplest way to install not only pandas, but Python and the most popular packages that make up the **SciPy stack (IPython, NumPy, Matplotlib, …) is with Anaconda**, a cross-platform (Linux, Mac OS X, Windows) Python distribution for data analytics and scientific computing.
 ***
