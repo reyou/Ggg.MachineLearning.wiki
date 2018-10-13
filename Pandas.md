@@ -7,6 +7,11 @@
 ***
 The simplest way to install not only pandas, but Python and the most popular packages that make up the **SciPy stack (IPython, NumPy, Matplotlib, …) is with Anaconda**, a cross-platform (Linux, Mac OS X, Windows) Python distribution for data analytics and scientific computing.
 ***
+```
+sudo pip3 install pandas
+sudo pip3 install pytest
+```
+***
 ### Windows
 The next step is to create a new conda environment. A conda environment is like a **virtualenv** that allows you to specify a specific version of Python and set of libraries. Run the following commands from a terminal window:
 ```
