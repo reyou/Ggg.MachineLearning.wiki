@@ -14,3 +14,6 @@ activate name_of_my_env
 activate gggenv
 ```
 ***
+### PyCharm Setup
+![](https://res.cloudinary.com/foodception/image/upload/v1539399884/Ggg.Github/Ggg.MachineLearning/conda.png)
+***
