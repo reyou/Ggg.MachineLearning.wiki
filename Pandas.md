@@ -23,6 +23,9 @@ activate gggenv
 ```
 ***
 ### PyCharm Setup
+
+* https://www.jetbrains.com/help/pycharm/conda-support-creating-conda-virtual-environment.html
+
 ![](https://res.cloudinary.com/foodception/image/upload/v1539399884/Ggg.Github/Ggg.MachineLearning/conda.png)
 ![](https://res.cloudinary.com/foodception/image/upload/v1539400212/Ggg.Github/Ggg.MachineLearning/anaconda.jpg)
 ***
