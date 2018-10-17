@@ -86,3 +86,37 @@ high bias (it’s underfitted) or high variance (it’s overfitted)
 Generally, overfitting occurs when the ratio of model complexity and training set size gets large. If you have a complex model, but also a relatively large training set, overfitting is less likely to occur.
 
 ![](https://s22.postimg.cc/8yyxqy1cx/image.png)
+
+***
+
+![](https://github.com/reyou/Ggg.MachineLearning/blob/master/notes/machine%20learning%20c%20artificial%20intelligence.PNG)  
+
+![](https://github.com/reyou/Ggg.MachineLearning/blob/master/notes/the%20problem%20of%20predicting%20annual%20income.PNG)  
+
+![](https://github.com/reyou/Ggg.MachineLearning/blob/master/notes/training%20data%20set%20and%20a%20test%20data%20set.PNG)  
+
+![](https://github.com/reyou/Ggg.MachineLearning/blob/master/notes/the%20problem%20of%20predicting%20annual%20income%202.PNG)  
+
+![](https://github.com/reyou/Ggg.MachineLearning/blob/master/notess/Bias-Variance%20Tradeoff.PNG)  
+
+![](https://github.com/reyou/Ggg.MachineLearning/blob/master/notes/gradient%20descent.png)  
+
+![](https://github.com/reyou/Ggg.MachineLearning/blob/master/notes/overfitting%20and%20underfitting.PNG)  
+
+![](https://github.com/reyou/Ggg.MachineLearning/blob/master/notes/scikit-learn%20algorithm%20cheat-sheet.png)  
+
+![](https://github.com/reyou/Ggg.MachineLearning/blob/master/notes/single%20neuron%20perceptron.PNG)  
+
+![](https://github.com/reyou/Ggg.MachineLearning/blob/master/notes/solving%20XOR%20with%20a%20Neural%20Net.png)  
+
+![](https://github.com/reyou/Ggg.MachineLearning/blob/master/notes/Backpropagation.PNG)  
+
+![](https://github.com/reyou/Ggg.MachineLearning/blob/master/notes/association%20rule.png)  
+
+![](https://github.com/reyou/Ggg.MachineLearning/blob/master/notes/discriminant.png)  
+
+![](https://github.com/reyou/Ggg.MachineLearning/blob/master/notes/Family%20Cars%20training%20set.png)  
+
+![](https://github.com/reyou/Ggg.MachineLearning/blob/master/notes/Vapnik-Chervonenkis%20(VC)%20Dimension.PNG)  
+
+***
