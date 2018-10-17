@@ -29,10 +29,11 @@ activate gggenv
 ### PyCharm Setup
 
 * https://www.jetbrains.com/help/pycharm/conda-support-creating-conda-virtual-environment.html
+* https://stackoverflow.com/questions/47624777/pycharm-anaconda-installation-is-not-found
 
 ![](https://res.cloudinary.com/foodception/image/upload/v1539399884/Ggg.Github/Ggg.MachineLearning/conda.png)
 ![](https://res.cloudinary.com/foodception/image/upload/v1539400212/Ggg.Github/Ggg.MachineLearning/anaconda.jpg)
-***
+*** 
 pandas is equipped with an exhaustive set of unit tests, covering about 97% of the codebase as of this writing. To run it on your machine to verify that everything is working (and that you have all of the dependencies, soft and hard, installed), make sure you have pytest and run:
 ```
 import pandas as pd
