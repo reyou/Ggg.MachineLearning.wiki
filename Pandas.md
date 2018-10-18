@@ -26,6 +26,11 @@ activate name_of_my_env
 activate gggenv
 ```
 ***
+### VS Code
+
+![](https://res.cloudinary.com/foodception/image/upload/v1539870774/Ggg.Github/Ggg.MachineLearning/vs_code.png)
+
+***
 ### PyCharm Setup
 
 * https://www.jetbrains.com/help/pycharm/conda-support-creating-conda-virtual-environment.html
