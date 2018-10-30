@@ -4,4 +4,5 @@
   * https://github.com/llSourcell/Learn_Data_Science_in_3_Months
 ***
 ![](https://i.imgur.com/sKGrPJm.png)
+![](https://i.imgur.com/ElnJnRY.png)
 ***
