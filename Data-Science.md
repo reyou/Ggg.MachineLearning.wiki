@@ -3,5 +3,5 @@
   * https://www.youtube.com/watch?v=9rDhY1P3YLA
   * https://github.com/llSourcell/Learn_Data_Science_in_3_Months
 ***
-![](https://i.imgur.com/undefined.png)
+![](https://i.imgur.com/sKGrPJm.png)
 ***
