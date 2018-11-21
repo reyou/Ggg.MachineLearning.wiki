@@ -1,10 +1,9 @@
 ***
-
 ### UCI Machine Learning Repository  
 https://archive.ics.uci.edu/ml/index.php 
-
 ***
-
+Open Neural Network Exchange (ONNX, also see https://onnx.ai/) format, an open source standard for representing deep learning models that enables models to be ported between frameworks. Caffe2, PyTorch, Microsoft Cognitive Toolkit (CNTK), Apache MXNet, and other tools are developing ONNX support, and a long list of part‐ ners such as AMD, Nvidia, IBM, Intel, and AWS have announced support. ONNX is the first step toward an open ecosystem in which AI developers can easily move between state-of-the-art tools and choose the combination that is best for them.
+***
 Typical steps in a machine learning project:  
 ![](https://s22.postimg.cc/eyozjfgtt/image.png)
 
