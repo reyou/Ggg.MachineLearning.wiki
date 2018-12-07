@@ -1,3 +1,23 @@
+### Overfitting 
+https://en.wikipedia.org/wiki/Overfitting
+
+In statistics, overfitting is "**the production of an analysis that corresponds too closely or exactly to a particular set of data, and may therefore fail to fit additional data or predict future observations reliably**".
+ 
+An **overfitted model** is a **statistical model** that contains more parameters than can be justified by the data. The essence of overfitting is to have unknowingly extracted some of the residual (of, relating to, or remaining as a residue; **left over**;) variation (i.e. the noise) as if that variation represented underlying model structure.
+
+**Underfitting** occurs when a statistical model **cannot adequately capture the underlying structure of the data**. An underfitted model is a model where some parameters or terms that would appear in a correctly specified model are missing.  Underfitting would occur, for example, **when fitting a linear model to non-linear data**. Such a model will tend to have poor predictive performance.
+
+### Difference between Linear and Non-linear Data Structure
+* https://techdifferences.com/difference-between-linear-and-non-linear-data-structure.html
+
+![](https://techdifferences.com/wp-content/uploads/2018/07/linear-vs-non-linear-data-structure.jpg)
+
+The examples included in the **linear data structure** are **array, stack, queue, linked list**, etc. An array is a group of a definite number of homogeneous elements or data items. Stack and queue are also an ordered collection of the elements like an array but there is a special condition where stack follows LIFO (Last in first out) order and queue employ FIFO (First in first out) to insert and delete the elements. Lists can be defined as a set of variable number data items.
+
+**Non-linear data structure** does not arrange the data consecutively rather it is arranged in sorted order. In this, the data elements can be attached to more than one element exhibiting the hierarchical relationship which involves the relationship between the child, parent, and grandparent. In the non-linear data structure, the **traversal of data elements and insertion or deletion are not done sequentially**. 
+
+The non-linear data structure utilizes the memory efficiently and does not require the memory declaration in advance. There are the two common examples of the non-linear data structure – **tree and graph**. A tree data structure organizes and stores the data elements in a hierarchical relationship.
+
 ### Batch normalization
 https://en.wikipedia.org/wiki/Batch_normalization
 
