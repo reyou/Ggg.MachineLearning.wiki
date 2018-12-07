@@ -1,3 +1,18 @@
+### Batch normalization
+https://en.wikipedia.org/wiki/Batch_normalization
+
+Batch normalization is a **technique for improving the performance and stability of artificial neural networks**. It is a technique to provide any layer in a neural network with inputs that are zero mean/unit variance. It is used to normalize the input layer by adjusting and scaling the activations.
+
+### Rectifier (neural networks)
+https://en.wikipedia.org/wiki/Rectifier_(neural_networks)
+
+In the context of artificial neural networks, the rectifier is an activation function defined as the positive part of its argument.
+
+### Convolutional neural network
+https://en.wikipedia.org/wiki/Convolutional_neural_network
+
+In deep learning, a convolutional neural network is a **class of deep neural networks**, most commonly applied to analyzing **visual imagery**. CNNs use a variation of multilayer perceptrons designed to require minimal preprocessing.
+
 ***
 * https://towardsdatascience.com/no-machine-learning-is-not-just-glorified-statistics-26d3952234e3
 * https://homes.cs.washington.edu/~pedrod/papers/cacm12.pdf
