@@ -132,10 +132,16 @@ The typical **supervised learning** tasks are regression and classification.
 **Regression** attempts to predict the values of continuous output variables based on a
 set of input variables. 
 
+### Classification
+
 **Classification** aims to classify sets of inputs into two or more
 classes (discrete output variables). Both regression and classification models are trained
 based on a set of inputs with known outputs—where known outputs are the output
 variables values or classes, which are supervised problems.
+
+A lot of good implementations of machine learning are actually classifiers. 
+Is an article **fake news or real news**, is this image of a leaf a palm frond, 
+a maple leaf or poison oak, is this sentence a run on sentence or not, etc.
 
 ## Unsupervised learning 
 is also a powerful tool that is is widely used. Among other
