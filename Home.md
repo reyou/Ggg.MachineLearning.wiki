@@ -33,7 +33,13 @@ In the context of artificial neural networks, the rectifier is an activation fun
 ### Convolutional neural network
 https://en.wikipedia.org/wiki/Convolutional_neural_network
 
-In deep learning, a convolutional neural network is a **class of deep neural networks**, most commonly applied to analyzing **visual imagery**. CNNs use a variation of multilayer perceptrons designed to require minimal preprocessing.
+
+### Deep Learning
+In deep learning, a convolutional neural network is a **class of deep neural networks**, most commonly applied to analyzing **visual imagery**. CNNs use a variation of **multilayer perceptrons** designed to require minimal preprocessing.
+
+Most deep learning models are based on **artificial neural networks**. A neural network is essentially layers upon layers of nodes that are connecting to each other in some goddamned magical way. When you have more than 1 or 2 layers between your input and output layers, you have a deep network! What is really cool is that when you train the network, it somehow figures out how to organize itself to recognize faces (for example). It might assign the **first layer** into pixel grouping, **the second** into edge detection, **the third** into nose understanding, and so on… but it figures it out all by itself. 
+
+![](https://cdn-images-1.medium.com/max/800/1*YjudcmA5OOxIKnweYzThFg.jpeg)
 
 ***
 * https://towardsdatascience.com/no-machine-learning-is-not-just-glorified-statistics-26d3952234e3
@@ -133,6 +139,7 @@ The typical **supervised learning** tasks are regression and classification.
 set of input variables. 
 
 ### Classification
+* https://towardsdatascience.com/understand-these-4-advanced-concepts-to-sound-like-a-machine-learning-master-d32843840b52
 
 **Classification** aims to classify sets of inputs into two or more
 classes (discrete output variables). Both regression and classification models are trained
@@ -142,6 +149,11 @@ variables values or classes, which are supervised problems.
 A lot of good implementations of machine learning are actually classifiers. 
 Is an article **fake news or real news**, is this image of a leaf a palm frond, 
 a maple leaf or poison oak, is this sentence a run on sentence or not, etc.
+
+**The key thing to know is that you have to follow some basic rules when you train a classifier**, otherwise it won’t work good.
+
+1. **Your training data has to be balanced**. That means you have to have the **same number of pictures of cats as you do of dogs**. If you try and train a model with uneven classes, it will naturally become **more biased** towards the class **with more examples**.
+1. The model isn’t going to just figure out which examples are wrong. **Your training data has to be squeaky clean**. If you have some examples of dogs in your cats folder then you’re really screwing yourself over. Go and move those photos to the dogs folder now.
 
 ## Unsupervised learning 
 is also a powerful tool that is is widely used. Among other
