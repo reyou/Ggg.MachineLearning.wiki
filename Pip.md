@@ -1,3 +1,10 @@
+* Title:	How To Install PIP to Manage Python Packages in Linux
+  * Url:	https://www.tecmint.com/install-pip-in-linux/
+
+```
+$ apt install python3-pip
+```
+
 ***
 ```
 $ pip --help
