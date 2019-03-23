@@ -1,3 +1,7 @@
+### Experience, Task, Performance
+
+![](https://i.imgur.com/sBneN3T.png)
+
 **The whole point of machine learning is to predict things based on patterns and other factors it has been trained with**. It can be anything; **housing prices based on zip code** and number of bedrooms, likelihood of a **flight delay based on time of year and weather**, tagging of objects or people in pictures etc.
 
 ### Overfitting 
