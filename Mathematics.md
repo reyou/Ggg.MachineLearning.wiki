@@ -1,3 +1,29 @@
+### Conditional Probability
+* Title:	Conditional probability and combinations | Probability and Statistics | Khan Academy - YouTube
+  * Url:	https://www.youtube.com/watch?v=xw6utjoyMi4
+
+The conditional probability rule is used when we want to determine the probability that an **event is going to**
+**take place, such that another event has already taken place**. This is mathematically represented as follows.
+
+![](https://i.imgur.com/PUh0PJG.png)
+
+### Marginal Probability
+* Title:	Marginal distribution and conditional distribution | AP Statistics | Khan Academy - YouTube
+  * Url:	https://www.youtube.com/watch?v=CAXQvTKP8sg
+
+The marginal probability rule is used when we already have the probability distribution for a set of random
+variables and **we want to compute the probability distribution for a subset of these random variables**. For
+discrete random variables, we can define marginal probability as follows.
+
+![](https://i.imgur.com/GwQfJzp.png)
+
+### Probability Density Function
+* Title:	Probability density functions | Probability and Statistics | Khan Academy - YouTube
+  * Url:	https://www.youtube.com/watch?v=Fvi9A_tEmXQ
+
+A probability density function, also known as PDF, is a **probability distribution over continuous random**
+**variables**. Popular examples include the normal, uniform, and student’s T distributions.
+
 ### Probability Mass Function
 * Title:	Introduction to discrete probability distributions - YouTube
   * Url:	https://www.youtube.com/watch?v=mrCxwEZ_22o
