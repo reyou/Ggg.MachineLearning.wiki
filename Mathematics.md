@@ -1,4 +1,7 @@
 ### Bayes Theorem
+* Title:	Bayes' Theorem - The Simplest Case - YouTube
+  * Url:	https://www.youtube.com/watch?v=XQoLVl31ZfQ
+
 This is another rule or theorem which is useful when we know the probability of an event of interest P(A), the
 conditional probability for another event based on our event of interest P(B | A) and we want to determine
 the conditional probability of our event of interest given the other event has taken place P(A | B). This can be
